@@ -11,6 +11,6 @@
     "bin": "exec.exe",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/Deide/exec/releases/download/v$version/exec_win_x86-64.zip"
+        "url": "https://github.com/Deide/exec/releases/download/v$version/exec.exe"
     }
 }
