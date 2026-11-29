@@ -36,7 +36,7 @@
     "post_install": [
         "$shim = Join-Path (shimdir $global) 'duckstation.exe'",
         "$exe  = Join-Path $dir 'duckstation-qt-x64-ReleaseLTCG.exe'",
-        "$lnk  = Join-Path (shortcut_folder $global) 'DuckStation.lnk'",
+        "$lnk  = Join-Path (shortcut_folder $global) 'PlayStation.lnk'",
         "$ws   = New-Object -ComObject WScript.Shell",
         "$s    = $ws.CreateShortcut($lnk)",
         "$s.TargetPath = $shim",
