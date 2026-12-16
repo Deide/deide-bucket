@@ -40,8 +40,8 @@
         "url": "https://api.github.com/repos/tgeorgiadis/quiver-launcher/releases/latest",
         "jsonpath": {
             "version": "$.tag_name",
-            "download": "$.assets[?(@.name =~ /QuiverLauncher-win-Portable.+\\.zip/i)].browser_download_url",
-            "hash": "$.assets[?(@.name =~ /QuiverLauncher-win-Portable/i)].digest"
+            "download": "$.assets[?(@.name =~ /QuiverLauncher-win-Portable\\.zip$/i)].browser_download_url",
+            "hash": "$.assets[?(@.name =~ /QuiverLauncher-win-Portable\\.zip$/i)].digest"
         },
         "regex": "v([\\d\\.]+)"
     },
